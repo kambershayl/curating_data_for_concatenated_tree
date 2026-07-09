@@ -1,0 +1,8 @@
+# R cache files
+*.RData
+cache/
+*.Rhistory
+.Rproj.user/
+
+# OS junk
+.DS_Store
